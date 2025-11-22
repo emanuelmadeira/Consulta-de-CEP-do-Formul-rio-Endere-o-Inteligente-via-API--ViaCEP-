@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endereço Inteligente - AVD1</title>
+</head>
+<body>
+
+    <h2>Formulário - Endereço Inteligente</h2>
+
+    <form id="form-endereco">
+        <label for="cep">CEP:</label><br>
+        <input type="text" id="cep" maxlength="8" placeholder="Digite o CEP"><br><br>
+
+        <label for="logradouro">Logradouro:</label><br>
+        <input type="text" id="logradouro"><br><br>
+
+        <label for="bairro">Bairro:</label><br>
+        <input type="text" id="bairro"><br><br>
+
+        <label for="cidade">Cidade:</label><br>
+        <input type="text" id="cidade"><br><br>
+
+        <label for="uf">UF:</label><br>
+        <input type="text" id="uf" maxlength="2"><br><br>
+
+        <p id="erro" style="color:red;"></p>
+
+        <button type="button" onclick="limparCampos()">Limpar Campos</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
